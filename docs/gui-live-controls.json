@@ -1,0 +1,17 @@
+{
+  "state": "已安全停止",
+  "games": "—",
+  "win": "—",
+  "avg": "—",
+  "illegal": "0",
+  "session": "session 120b0cec0ad8 · 回合 1 · 行动方 Left",
+  "summary": "血量 20 · 手牌 5 · 场面 0",
+  "mask": "合法 4 / 299 · 出牌 3 · 单位 0 · 结束 1 · 抉择 0",
+  "last_action": [],
+  "series": [],
+  "logs": [
+    "PPO | step=0 episodes=0 device=cpu seed=42 deck=Jp-USA opponent=random",
+    "训练结束（stopped）。检查点: outputs\\gui-final-live-run\\latest.pt"
+  ],
+  "health": "204 维观测 / 299 维动作"
+}

@@ -1,0 +1,1 @@
+ python:"D:\desktop\2048\.venv"

@@ -1,0 +1,258 @@
+{
+  "games": 6,
+  "wins": 4,
+  "draws": 2,
+  "losses": 0,
+  "winrate": 0.6666666666666666,
+  "drawrate": 0.3333333333333333,
+  "winrate_ci95": [
+    0.299993315138392,
+    0.9032285888942195
+  ],
+  "avg_steps": 68.5,
+  "avg_decision_ms": 8.245383215891997e-06,
+  "truncated": 0,
+  "illegal_action_count": 0,
+  "model": "G:\\KARDS\\outputs\\confirmed-tail-ppo\\final.pt",
+  "deck_config": {
+    "left_deck": "Jp-Pol-Boom",
+    "right_deck": "Jp-USA",
+    "swap_sides": true
+  },
+  "eval_seed": 500000,
+  "per_opponent": {
+    "checkpoint:outputs\\confirmed-tail-ppo\\final.pt": {
+      "games": 2,
+      "wins": 1,
+      "draws": 1,
+      "losses": 0,
+      "winrate": 0.5,
+      "winrate_ci95": [
+        0.09453120573423068,
+        0.9054687942657693
+      ],
+      "avg_steps": 101.0,
+      "truncated": 0,
+      "illegal_action_count": 0,
+      "avg_decision_ms": 3.8973605204458266e-06,
+      "decisions": 108,
+      "submitted": 108,
+      "side_Left": {
+        "games": 1,
+        "wins": 1,
+        "winrate": 1.0,
+        "winrate_ci95": [
+          0.20654931437723728,
+          1.0
+        ],
+        "avg_steps": 133.0
+      },
+      "side_Right": {
+        "games": 1,
+        "wins": 0,
+        "winrate": 0.0,
+        "winrate_ci95": [
+          0.0,
+          0.7934506856227627
+        ],
+        "avg_steps": 69.0
+      }
+    },
+    "rule": {
+      "games": 2,
+      "wins": 1,
+      "draws": 1,
+      "losses": 0,
+      "winrate": 0.5,
+      "winrate_ci95": [
+        0.09453120573423068,
+        0.9054687942657693
+      ],
+      "avg_steps": 52.5,
+      "truncated": 0,
+      "illegal_action_count": 0,
+      "avg_decision_ms": 1.5478698909171924e-05,
+      "decisions": 56,
+      "submitted": 56,
+      "side_Left": {
+        "games": 1,
+        "wins": 1,
+        "winrate": 1.0,
+        "winrate_ci95": [
+          0.20654931437723728,
+          1.0
+        ],
+        "avg_steps": 62.0
+      },
+      "side_Right": {
+        "games": 1,
+        "wins": 0,
+        "winrate": 0.0,
+        "winrate_ci95": [
+          0.0,
+          0.7934506856227627
+        ],
+        "avg_steps": 43.0
+      }
+    },
+    "random": {
+      "games": 2,
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "winrate": 1.0,
+      "winrate_ci95": [
+        0.3423802275066529,
+        1.0
+      ],
+      "avg_steps": 52.0,
+      "truncated": 0,
+      "illegal_action_count": 0,
+      "avg_decision_ms": 9.418488166519463e-06,
+      "decisions": 55,
+      "submitted": 55,
+      "side_Left": {
+        "games": 1,
+        "wins": 1,
+        "winrate": 1.0,
+        "winrate_ci95": [
+          0.20654931437723728,
+          1.0
+        ],
+        "avg_steps": 43.0
+      },
+      "side_Right": {
+        "games": 1,
+        "wins": 1,
+        "winrate": 1.0,
+        "winrate_ci95": [
+          0.20654931437723728,
+          1.0
+        ],
+        "avg_steps": 61.0
+      }
+    }
+  },
+  "games_records": [
+    {
+      "winner": "Left",
+      "reward": 1.0,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "steps": 133,
+      "side": "Left",
+      "seed": 1485033855,
+      "opponent": "checkpoint:outputs\\confirmed-tail-ppo\\final.pt",
+      "terminal": true,
+      "truncated": false,
+      "illegal_action_count": 0,
+      "server_illegal": 0,
+      "decision_seconds": 8.185064833768958e-08,
+      "decisions": 87,
+      "wall_seconds": 0.8789689000004728,
+      "submitted": 87,
+      "truncation_reason": null
+    },
+    {
+      "winner": "Left",
+      "reward": 0.0,
+      "win": 0,
+      "draw": 1,
+      "loss": 0,
+      "steps": 69,
+      "side": "Right",
+      "seed": 2056631093,
+      "opponent": "checkpoint:outputs\\confirmed-tail-ppo\\final.pt",
+      "terminal": true,
+      "truncated": false,
+      "illegal_action_count": 0,
+      "server_illegal": 0,
+      "decision_seconds": 3.3906428787045966e-07,
+      "decisions": 21,
+      "wall_seconds": 0.21797760000026756,
+      "submitted": 21,
+      "truncation_reason": null
+    },
+    {
+      "winner": "Left",
+      "reward": 1.0,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "steps": 62,
+      "side": "Left",
+      "seed": 645297805,
+      "opponent": "rule",
+      "terminal": true,
+      "truncated": false,
+      "illegal_action_count": 0,
+      "server_illegal": 0,
+      "decision_seconds": 1.5478955112564528e-07,
+      "decisions": 46,
+      "wall_seconds": 0.22445430000061606,
+      "submitted": 46,
+      "truncation_reason": null
+    },
+    {
+      "winner": "Left",
+      "reward": 0.0,
+      "win": 0,
+      "draw": 1,
+      "loss": 0,
+      "steps": 43,
+      "side": "Right",
+      "seed": 431141590,
+      "opponent": "rule",
+      "terminal": true,
+      "truncated": false,
+      "illegal_action_count": 0,
+      "server_illegal": 0,
+      "decision_seconds": 7.120175877879824e-07,
+      "decisions": 10,
+      "wall_seconds": 0.09789089999958378,
+      "submitted": 10,
+      "truncation_reason": null
+    },
+    {
+      "winner": "Left",
+      "reward": 1.0,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "steps": 43,
+      "side": "Left",
+      "seed": 1453358758,
+      "opponent": "random",
+      "terminal": true,
+      "truncated": false,
+      "illegal_action_count": 0,
+      "server_illegal": 0,
+      "decision_seconds": 2.542967288778462e-07,
+      "decisions": 28,
+      "wall_seconds": 0.10985759999948641,
+      "submitted": 28,
+      "truncation_reason": null
+    },
+    {
+      "winner": "Right",
+      "reward": 1.0,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "steps": 61,
+      "side": "Right",
+      "seed": 568999942,
+      "opponent": "random",
+      "terminal": true,
+      "truncated": false,
+      "illegal_action_count": 0,
+      "server_illegal": 0,
+      "decision_seconds": 2.6372012028072434e-07,
+      "decisions": 27,
+      "wall_seconds": 0.14761230000021897,
+      "submitted": 27,
+      "truncation_reason": null
+    }
+  ]
+}

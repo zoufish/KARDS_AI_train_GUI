@@ -1,0 +1,41 @@
+# PPO + MLP baseline, reproducible starting point. Tune with a new YAML, keep run configs.
+algorithm: ppo
+server_url: http://127.0.0.1:8642
+lr: 3.0e-4
+gamma: 0.99
+gae_lambda: 0.95
+clip_eps: 0.2
+epochs: 4
+minibatch_size: 256
+entropy_coef: 0.01
+value_coef: 0.5
+max_grad_norm: 0.5
+rollout_steps: 2048
+workers: 1                 # 同步起点：每个 worker 独占 session，串行 step；多 session 评测另设 eval_workers
+max_steps_per_episode: 500
+max_opponent_steps: 500
+reward_mode: terminal
+normalize_advantage: true
+train_side: Left
+left_deck: Jp-Pol-Boom
+right_deck: Jp-USA
+opponent: random          # random / rule / pool / hybrid_pool（后两项为冻结池实验）
+seed: 42
+hidden: 256
+updates: 20               # PPO 更新次数（每次采样 workers×rollout_steps 个训练方决策）
+eval_every: 5             # 每 N 次更新评测；0 关闭周期评测
+eval_games: 20            # 每个对手的局数；swap_sides 开启时左右各用一半
+eval_opponents: [random, rule]
+eval_workers: 4           # 独立 session 并行评测
+swap_sides: false
+save_best: true
+read_retries: 2
+http_timeout: 15
+target_kl: 0.05           # 早停阈值；设 null 可禁用
+recover_session_errors: false
+selfplay:
+  interval: 5
+  pool_size: 4
+  hybrid_rate: 0.2
+  temperature: 1.0
+  latest_rate: 0.5

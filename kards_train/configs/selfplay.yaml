@@ -1,0 +1,40 @@
+# Frozen-model pool with anchor opponents; each 5 updates freezes another snapshot.
+algorithm: ppo
+server_url: http://127.0.0.1:8642
+lr: 3.0e-4
+gamma: 0.99
+gae_lambda: 0.95
+clip_eps: 0.2
+epochs: 4
+minibatch_size: 256
+entropy_coef: 0.01
+value_coef: 0.5
+max_grad_norm: 0.5
+rollout_steps: 2048
+workers: 1
+max_steps_per_episode: 500
+max_opponent_steps: 500
+http_timeout: 15
+reward_mode: terminal
+train_side: Left
+left_deck: Jp-Pol-Boom
+right_deck: Jp-USA
+opponent: hybrid_pool
+selfplay:
+  interval: 5
+  pool_size: 4
+  freeze_rate: 0.5
+  hybrid_rate: 0.2
+  temperature: 1.0
+  latest_rate: 0.5
+initial_opponents: []     # 可列为已训练的 MLP 检查点，每 worker 在各游戏间采样不同对手
+seed: 42
+hidden: 256
+updates: 50
+eval_every: 5
+eval_games: 20
+eval_opponents: [random, rule]
+eval_workers: 4
+swap_sides: true
+read_retries: 2
+target_kl: 0.05

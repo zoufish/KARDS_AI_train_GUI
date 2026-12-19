@@ -1,0 +1,23 @@
+{
+  "random": {
+    "baseline_wins": 21,
+    "candidate_wins": 42,
+    "baseline_only_wins": 1,
+    "candidate_only_wins": 22,
+    "two_sided_exact_mcnemar_p": 5.7220458984375e-06
+  },
+  "initial:42": {
+    "baseline_wins": 22,
+    "candidate_wins": 29,
+    "baseline_only_wins": 3,
+    "candidate_only_wins": 10,
+    "two_sided_exact_mcnemar_p": 0.09228515625
+  },
+  "rule": {
+    "baseline_wins": 16,
+    "candidate_wins": 19,
+    "baseline_only_wins": 2,
+    "candidate_only_wins": 5,
+    "two_sided_exact_mcnemar_p": 0.453125
+  }
+}
